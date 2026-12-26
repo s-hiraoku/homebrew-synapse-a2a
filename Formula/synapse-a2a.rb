@@ -1,8 +1,8 @@
 class SynapseA2a < Formula
   desc "Agent-to-Agent communication protocol for CLI agents"
   homepage "https://github.com/s-hiraoku/synapse-a2a"
-  url "https://files.pythonhosted.org/packages/3f/c2/3bcf39254e9997bb25c922e037b7e68749a0cc2cdb48c49e67cec09d1e06/synapse_a2a-0.5.0.tar.gz"
-  sha256 "a9469fe86857842c95d109ef8823f9f7d18651c5f6e090e532009f1d2263e733"
+  url "https://files.pythonhosted.org/packages/aa/e8/8a2cfefa8e930bfb011b9e180662d1687cdf8eb67cee450dac169984c011/synapse_a2a-0.36.0.tar.gz"
+  sha256 "116770b26cb45b8c05459a210d53237a92a2474e24ac8bed2c5ffbc80b7a349e"
   license "MIT"
 
   depends_on "python@3.12"
